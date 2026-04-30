@@ -1,4 +1,125 @@
 # TasksManger
+# ✅ Task Management Application
+
+## 📌 Project Overview
+
+This is a simple and user-friendly task management web application built using Angular.
+It helps users organize their daily tasks, track progress, and manage productivity efficiently.
+
+---
+
+## 🚀 Features
+
+### 📝 Add Tasks
+
+* Users can add new tasks easily
+* Input validation for better user experience
+
+---
+
+### 📋 Task List
+
+* Display all tasks in a clean layout
+* Each task shows:
+
+  * Title
+  * Status (completed / not completed)
+
+---
+
+### ✔️ Mark as Completed
+
+* Users can mark tasks as done
+* Visual indication for completed tasks
+
+---
+
+### ❌ Delete Tasks
+
+* Remove tasks from the list
+* Keep task list organized
+
+---
+
+### ✏️ Edit Tasks
+
+* إمكانية تعديل المهمة
+* تحديث البيانات بسهولة
+
+---
+
+### 💾 Local Storage
+
+* حفظ المهام باستخدام LocalStorage
+* البيانات تفضل موجودة حتى بعد refresh
+
+---
+
+## 🧰 Technologies Used
+
+* Angular
+* TypeScript
+* HTML5
+* CSS3
+
+---
+
+## 📂 Project Structure
+
+* Components:
+
+  * Task List
+  * Task Form
+* Features:
+
+  * CRUD Operations (Create, Read, Update, Delete)
+
+---
+
+## ▶️ How to Run the Project
+
+```bash id="task1"
+npm install
+ng serve
+```
+
+Then open:
+http://localhost:4200
+
+---
+
+## 🌐 Live Demo
+
+(Add your deployed link here)
+
+---
+
+## 📸 Screenshots
+
+(Add screenshots of:
+
+* Task list
+* Add task form
+* Completed tasks)
+
+---
+
+## 💡 Future Improvements
+
+* Add due dates and reminders
+* Task categories
+* User authentication
+* Backend integration
+
+---
+
+## 👩‍💻 Developer
+
+Developed as a Front-End Angular project.
+
+---
+
+⭐ If you like this project, feel free to star the repository!
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.1.
 
