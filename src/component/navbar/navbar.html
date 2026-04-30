@@ -1,0 +1,24 @@
+<nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Taskify</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active  color" aria-current="page" href="#" (click)="toggel(); $event.preventDefault()">
+
+<i [class]="isdarkmode ? 'bi bi-sun-fill' : 'fa-solid fa-moon'"></i>
+
+        </a>
+         @if(!isLoggedIn){
+          <button class="btn" (click)="gotobage()" >Sign Up</button>
+         }
+        @else{
+           <span class="fw-bold">Hi, {{ currentUser.name }} 👋</span>
+         <a routerLink="/sign-up" > <i class="fa fa-user-circle fa-lg"></i></a>  
+        }
+      </div>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,92 @@
+section{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+h1{
+    color: rgb(255, 70, 70);
+    margin-top: 20px;
+    margin-bottom: 100px;
+}
+.inputs input{
+    width: 40%;
+    height: 35px;
+    border: none;
+    background: rgb(236, 231, 231);
+    border-radius: 20px;
+    margin: 4px 0;
+     
+    padding: 4px;
+    outline: none;
+    margin-top: 50px;
+}
+.inputs input:focus{
+    transform: scale(1.1);
+    background-color: rgb(232, 220, 220);
+}
+button{
+    background-color :transparent;
+    color: rgb(14, 14, 14);
+    border: 2px solid rgb(239, 171, 171);
+    border-radius: 20px;
+    width: 150px;
+    height: 35px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.5s ease;
+    margin-top: 10px;
+}
+button:hover{
+letter-spacing: 1px;
+background-color: rgb(225, 153, 153);
+color: aliceblue;
+border: none;
+}
+ .card{
+    height: 50px;
+     
+ }
+ ::placeholder{
+    color: #181717;
+    padding-left:15px ;
+ }
+ .text-decoration-line-through {
+  text-decoration: line-through;
+  color: gray;
+}
+/* fade-out animation */
+ .fade-out {
+  animation: fadeOut 1s forwards;
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.95); }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (max-width:600px){
+    .card{
+        height: 80px;
+    }
+    .card button{
+        width: 60px;
+    }
+    .card button:hover{
+        letter-spacing: 0;
+    }
+    input{
+        width: 300px !important;
+    }
+    span{
+        margin: 9px;
+    }
+}

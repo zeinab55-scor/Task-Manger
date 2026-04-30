@@ -1,0 +1,49 @@
+<section class="mytask">
+  <h1>Add Your Tasks Here</h1>
+
+  @if(task.length === 0) {
+    <p>No tasks yet! Add one</p>
+  }
+
+  @for(t of task; track $index; let i = $index) {
+    <div class="card mb-2 fade-in"  [id]="'task-' + i"  >
+      <div class="card-body d-flex justify-content-between align-items-center">
+        <span>{{ i + 1 }}-</span>
+ 
+        <span [ngClass]="{ 'text-decoration-line-through': t.completed }">
+          {{ t.title }}
+        </span>
+
+        <span>{{ t.date | date: 'short' }}</span>
+
+        <input type="checkbox" [checked]="t.completed" (change)="toggleComplete(i)">
+
+        <button class="btn btn-danger btn-sm" (click)="delet(i)" style="margin-top: -10px;"  >
+          Delete
+        </button>
+      </div>
+    </div>
+     
+  }
+  @if(task.length !== 0){
+    <button (click)="deletall()" >Delete All</button>
+     
+  }
+  
+  @if (lastDeleted.length > 0) {
+    <button class="btn btn-secondary mt-3" (click)="restor()">Undo Delete</button>
+  }
+
+  <form (submit)="ifAdd(); $event.preventDefault()">
+    <div class="inputs">
+      <input
+        type="text"
+        placeholder="Add your Task"
+        name="taskInput"
+        [(ngModel)]="newtask"
+      >
+    </div>
+    <button>ADD</button>
+  </form>
+</section>
+

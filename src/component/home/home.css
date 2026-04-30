@@ -1,0 +1,39 @@
+section{
+    margin-left: 590px;
+    margin-top: 200px;
+}
+h1{
+    margin-left: 110px;
+    color: rgb(255, 70, 70);
+    margin-bottom: 30px;
+}
+  
+  .button2 button{
+  background-color:rgb(255, 70, 70);
+    color: aliceblue;
+    border: none;
+    border-radius: 20px;
+    width: 150px;
+    height: 35px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.5s ease;
+    margin-left: 100px;
+  }
+   .button2 button:hover{
+    border: 2px solid rgb(255, 70, 70);
+    color: #000;
+    background-color: transparent;
+    letter-spacing: 1px;
+   }
+ .btnn{
+    display: flex;
+ }
+ @media(max-width:600px){
+  section{
+    width: 90%;
+    margin-left: 80px;
+  }
+    
+
+ }
